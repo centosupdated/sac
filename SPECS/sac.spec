@@ -1,6 +1,6 @@
 Name: sac
 Version: 1.3
-Release: 28%{?dist}
+Release: 30%{?dist}
 Summary: Java standard interface for CSS parser
 License: W3C
 #Original source: http://www.w3.org/2002/06/%{name}java-%{version}.zip
@@ -22,7 +22,6 @@ SAC is a standard interface for CSS parsers, intended to work with CSS1, CSS2,
 CSS3 and other CSS derived languages.
 
 %package javadoc
-Group: Development/Java
 Summary: Javadoc for %{name}
 
 %description javadoc
@@ -51,6 +50,12 @@ jar ufm build/lib/sac.jar %{SOURCE2}
 %license COPYRIGHT.html
 
 %changelog
+* Sat Feb 02 2019 Fedora Release Engineering <releng@fedoraproject.org> - 1.3-30
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_30_Mass_Rebuild
+
+* Sat Jul 14 2018 Fedora Release Engineering <releng@fedoraproject.org> - 1.3-29
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_29_Mass_Rebuild
+
 * Fri Feb 09 2018 Fedora Release Engineering <releng@fedoraproject.org> - 1.3-28
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
